@@ -1,0 +1,13 @@
+# Dependencies and generated output
+node_modules/
+dist/
+release/
+coverage/
+
+# Local environment
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,40 @@
+name: Bug report
+description: 报告可复现的问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 请不要提交密钥、客户信息、真实订单或其他敏感数据。
+  - type: input
+    id: summary
+    attributes:
+      label: 问题简述
+      placeholder: 清楚描述发生了什么
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 包括浏览器、操作步骤和输入单位；请仅使用虚构数据。
+      placeholder: |
+        1. 打开……
+        2. 输入……
+        3. 看到……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为与实际结果
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / 提交号
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他上下文
+      description: 可附脱敏截图。不要附带个人或商家敏感信息。

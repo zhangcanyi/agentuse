@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "出海罗盘 · CrossBorder Compass",
+  "short_name": "出海罗盘",
+  "description": "跨境电商卖家的利润、物流、选品与库存规划工作台。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7f4",
+  "theme_color": "#f5f7f4",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

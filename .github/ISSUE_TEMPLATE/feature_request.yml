@@ -1,0 +1,23 @@
+name: Feature request
+description: 提出一个可验证的卖家场景需求
+labels: [enhancement]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 卖家场景
+      description: 你在什么市场、什么经营环节遇到什么问题？
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 希望的解决方式
+      description: 说明最小可用行为和怎样判断它有效。
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: 数据与合规考虑
+      description: 如涉及外部数据，请提供来源、许可、更新频率与地区限制；不要贴真实凭证或客户数据。

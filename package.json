@@ -1,0 +1,24 @@
+{
+  "name": "crossborder-compass",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Privacy-first cross-border commerce planning tools, packaged as a static PWA.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "node --test",
+    "check": "node --check app.js && node --test",
+    "package": "npm run check && npm run build && node scripts/package.mjs"
+  },
+  "files": [
+    "dist/**",
+    "README.md",
+    "LICENSE"
+  ]
+}
